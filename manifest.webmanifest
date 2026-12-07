@@ -1,0 +1,22 @@
+{
+  "name": "Safari Speak",
+  "short_name": "Safari Speak",
+  "description": "Swahili phrasebook and safari planning, works offline.",
+  "start_url": "phrasebook.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F8F7",
+  "theme_color": "#0E5A5F",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+SAFARI SPEAK - FLAT VERSION (no folders)
+
+Every file is in this one folder. There are no subfolders, so nothing can end up in the
+wrong place when you upload to GitHub.
+
+TO UPLOAD
+1. Unzip this file. Open the new folder.
+2. In GitHub: Add file > Upload files.
+3. In the folder, press Ctrl+A (Cmd+A on Mac) to select everything and drag it all in.
+   There are 83 files, which is under GitHub's limit of 100 files per upload.
+4. Wait for every file to finish, then click Commit changes.
+5. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+
+NOTES
+- index.html must be at the top of your repository, next to the other files.
+- Photos are built into the web pages, and also kept as separate files for link previews.
+- SETUP.md and LAUNCH.md were written for the folder version. Where they mention folders such
+  as images/ or destinations/, read it as "the same file, in this one folder".
+- Optional audio: put files such as karibu.mp3 here (same folder).
+- Optional gallery: put photos named gallery-1.webp, gallery-2.webp ... here.
+- Optional video: hello.mp4, hello.jpg and hello.vtt go here too.
+- After you know your web address, run:  python3 set-domain.py https://YOUR-USERNAME.github.io/REPO
